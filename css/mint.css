@@ -1,0 +1,322 @@
+@charset "Shift_JIS";
+a:link{
+	color:#88aaff;
+	background-color: #fffffe;
+}
+a:visited{
+	color:#7799ff;
+	background-color: #fffffe;
+}
+A:hover 
+{ 
+	color: #6DA4FF ;
+/*	background-color: #bdfeff ; */
+	background-color: #eefeff ;
+/*		background-image:url("cssres/backmint_radiant.png"); */
+/*	background-image:url("cssres/backmint.png"); */
+}
+body
+{
+	color: #516875;
+	background-color: #fffffe;
+	background-image:url("");
+}
+h1
+{
+	font-size: 1.8em ;
+	text-align: left ;
+	color: #a3b6c1 ;
+	background-color: #fffefe;
+	padding-top: 2px ;
+	padding-bottom: 2px ;
+	padding-left: 2px ;
+	padding-right: 0px ;
+	margin-top: 1px ;
+	margin-left: 1px ;
+	margin-right: 1px ;
+	margin-bottom: 5px ;
+	border-color: #000000 ;
+	border-style: double ;
+	border-width: 0px 0px 0px 0px ;
+	white-space: nowrap;
+	width:99%; 
+}
+
+h2
+{
+	background-color: #fffffe;
+	border-color: #e2e8ec ;
+	border-width: 0px 0px 2px 0px ;
+	color: #a3b6c1 ;
+
+	font-size: 1.5em ;
+	text-align: left ;
+	padding-top: 5px ;
+	padding-bottom: 5px ;
+	padding-left: 5px ;
+	padding-right: 0px ;
+	margin-top: 1px ;
+	margin-left: 1px ;
+	margin-right: 1px ;
+	margin-bottom: 5px ;
+	border-style: solid ;
+	border-width: 0px 0px 0px 3px ;
+	white-space: nowrap;
+	width:99%; 	
+}
+h3
+{
+	color: #3aa0a0 ;
+	border-color: #a2e8ec ;
+	background-color: #ffffff;
+	border-width: 0px 0px 1px 0px;
+
+	font-size: 1.1em ;
+	text-align: left ;
+	padding-top: 10px ;
+	padding-bottom: 10px ;
+	padding-left: 10px ;
+	padding-right: 0px ;
+	margin-top: 1px ;
+	margin-left: 1px ;
+	margin-right: 1px ;
+	margin-bottom: 5px ;
+	border-color: #55aaff ;
+	border-style: solid ;
+	white-space: nowrap;
+	width:99%; 
+
+}
+blockquote
+{
+	/* border-color: #ffcc55 ; */
+	border-color: #aaccff ;
+}
+cite 
+{
+	color: #ff0055;
+	background-color: #fffffe;
+}
+cite.qt
+{
+	color: #ff0055;
+	background-color: #fffffe;
+}
+.dark
+{
+	color: #ddddff ;
+	background-color: #555566 ;
+	border-color: #222244 ;
+	border-width: 1px 1px 1px 1px;
+}
+.night
+{
+	color: #dcffff ;
+	background-color: #80a5ff ;
+	border-color: #5500ff ;
+	border-width: 1px 2px 2px 1px;
+}
+.black
+{
+	color: #000000 ;
+	background-color: #fffffe;
+	font-size: 0.9em;
+}
+.pink
+{
+	color: #ff80aa ;
+	background-color: #ffe5ff ;
+	border-color: #dd22cc ;
+	border-width: 0px 1px 1px 0px
+}
+.animate
+{
+	color: #ffffff ;
+	background-color: #5259a5 ;
+	border-color: #f7d700 ;
+	border-width: 0px 0px 3px 0px
+}
+.gamers
+{
+	color: #000000 ;
+	background-color: #fefe55 ;
+	border-color: #00aa00 ;
+	border-width: 0px 1px 1px 0px
+}
+.akibaookoku
+{
+	color: #ffff00 ;
+	background-color: #ff0000 ;
+	border-color: #66ff00 ;
+	border-width: 3px 0px 3px 0px
+}.sugar
+{
+	color: #6a70B0 ;
+	background-color: #feffff ;
+	border-color: #00aaaa ;
+	border-width: 0px 1px 1px 0px
+}
+.pitaten
+{
+	color: #942453 ;
+	background-color: #ffffff ;
+	border-color: #942453 ;
+	border-width: 0px 0px 2px 0px
+}
+.aurantiacus
+{
+	color: #f5c574 ;
+	background-color: #226f72 ;
+	border-color: #c5a500 ;
+	border-width: 1px 2px 2px 1px
+}
+.luna
+{
+	color: #eeffff ;
+	background-color: #224499 ;
+	border-color: #0000ff ;
+	border-width: 2px 2px 2px 2px
+}
+.suica
+{
+	color: #0000aa ;
+	background-color: #f0f0ee ;
+	border-color: #00dd00 ;
+	border-width: 4px 0px 4px 0px
+}
+.cmc
+{
+	color: #ffffff ;
+	background-color: #000066 ;
+	border-color: #143FA3 ;
+	border-width: 1px 2px 2px 1px
+}
+.lavender
+{
+	color: #633aa4;
+	background-color: #eac3ea;
+	border-color: #aa70bd;
+	border-width: 0px 1px 1px 0px
+}
+.silver
+{
+	color: #848484;
+	background-color: #ededed;
+	border-color: #ababab;
+	border-width: 1px 2px 2px 1px
+}
+.kino
+{
+	color: #ffffff;
+	background-color: #5c8054;
+	border-color: #4d7755;
+	border-width: 0px 1px 1px 0px
+}
+.clover
+{
+	color: #55bbdd ;
+	background-color: #ffffff ;
+	border-color: #44bbaa ;
+	border-width: 0px 0px 2px 0px
+}
+.quartett
+{
+	color: #000000 ;
+	background-color: #c8e199 ;
+	border-color: #d1f440 ;
+	border-width: 1px 2px 2px 1px
+}
+.newyear
+{
+	color: #ffffff;
+	background-color: #f3200b;
+	border-color: #c2160c;
+	border-width: 1px 2px 2px 1px;
+}
+.ln
+{
+	color: #ff0077;
+	background-color: #fffffe;
+}
+.caution
+{
+	text-align: left ;
+	color: red;
+	background-color: #fffffe;
+}
+.blue2
+{
+	color: #800050;
+	background-color: #fffffe;
+}
+.script
+{
+	color: #ff0055;
+	background-color: #fffffe;
+	font-size: 0.8em;
+}
+.mark
+{
+	color: #b50011;
+	background-color: #fffffe;
+}
+.rx
+{
+	color: #2255f5;
+	background-color: #fffffe;
+}
+dt
+{
+	color: #33aacc;
+	background-color: #fffffe;
+}
+dd
+{
+	color: #555599;
+	background-color: #fffffe;
+	margin: 5px ;
+	padding-left: 15px 
+}
+ol
+{
+	color: #ff0055;
+	background-color: #fffffe;
+}
+ul
+{
+	color: #519999;
+	background-color: #fffffe;
+}
+.serial
+{
+	color: #00aaee;
+	background-color: #fffffe;
+	padding: 1px ;
+	border-width: 0px 0px 2px 0px ;
+	font-size: 0.8em;
+	border-style: double
+}
+sup
+{
+	color: #0000ee;
+	background-color: #fffffe;
+	vertical-align: 0.6em
+}
+sup.xp
+{
+	color: #ff2200;
+	background-color: #fffffe;
+	vertical-align: 0.4em;
+	font-weight: bold
+}
+.small
+{
+	color: #4000c0;
+	background-color: #fffffe;
+	background-image:url("")
+}
+ol
+{
+	color: #519999;
+	background-color: #fffffe;
+}
